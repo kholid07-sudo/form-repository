@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Pembelian Barang</title>
+    <link rel="stylesheet" href="./css/tugas-formdantable.css" />
+  </head>
+  <body id="body-form">
+    
+    <h1>Form Pembelian Barang</h1>
+
+    <div class="container">
+      <form action="#">
+        <div>
+          <div class="i">
+            <label for="front-name">Nama Depan</label>
+            <input type="text" id="front-name" placeholder="Nama Depan" />
+          </div>
+          <div class="i">
+            <label for="back-name">Nama Belakang</label>
+            <input type="text" id="back-name" placeholder="Name Belakang" />
+          </div>
+        </div>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Masukkan Email" />
+
+        <label for="telephone">Nomor Telephone</label>
+        <div class="e">
+          <input type="number" id="telephone" placeholder="Masukkan Nomor" />
+          <button id="e">Verifikasi</button>
+        </div>
+
+        <label for="barang">Jenis Pembelian</label>
+        <select name="jenis pembelian" id="barang">
+          <option value="#">Pilih Jenis Barang</option>
+          <option value="sepatu">Sepatu</option>
+          <option value="tas">Tas</option>
+          <option value="jaket">Jaket</option>
+          <option value="topi">Topi</option>
+          <option value="sandal">sandal</option>
+        </select>
+
+        <label for="tanggal">Tanggal Pembelian</label>
+        <input type="date" id="Tanggal" />
+
+        <label for="harga">Harga Barang</label>
+        <input type="number" id="harga" placeholder="Masukkan Harga" />
+
+        <button>Submit</button>
+      </form>
+
+      <div class="sampingan"></div>
+    </div>
+
+  </body>
+</html>
